@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# Runtime artifacts (never commit generated media or user data)
+*.srt
+*.m4a
+*.mp4
+*.json.bak
+manifest.json
+videos.json
+transcripts.json
+bilibili_knowledge/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+
+# Logs
+*.log
